@@ -26,6 +26,8 @@ node_modules/
 .serverless/
 infra/.serverless/
 package-lock.json
+# Pinned for reproducible `npm ci` (tests/unit/test_infra_configuration.py render harness)
+!infra/package-lock.json
 
 # Build artifacts
 dist/
